@@ -3,7 +3,7 @@ massa = float(input("Informe a sua massa: ").replace(",",'.'))
 altura = float(input("Informe a sua altura: ").replace(",",'.'))
 imc = massa/(altura * altura)
 
-print("Seu IMC é:", imc)
+print(f"{nome}, seu IMC é, {imc: .2f}")
 
 if imc < 18.5:
     print(f"{nome} está abaixo do peso")
@@ -14,7 +14,7 @@ elif imc <30:
 elif imc <35:
     print(f"{nome} está obeso")
 elif imc <40:
-    print(f"{nome} está com obesidade nivel 2")
+    print(f"{nome} está com obesidade nivel 2.")
 else:
     print(f"{nome} está com obsesidade mórbida") 
 
