@@ -1,7 +1,7 @@
 nomes = []
 
 while True:
-    nomes = input("Nome: ")
+    nome = input("Nome: ")
     if nome == "":
      break
     nomes.append(nome)
